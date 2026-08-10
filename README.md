@@ -21,7 +21,7 @@ class Sriram:
     location    = "Chennai, Tamil Nadu, India"
     degree      = "B.E. CSE (IoT) @ Sri Sairam Institute of Technology"
     year        = "2024–2028"
-    cgpa        = 7.1
+    cgpa        = 7.46
 
     stack       = ["Python", "Java", "React.js", "Next.js",
                    "Arduino", "MySQL", "Linux", "Git"]
